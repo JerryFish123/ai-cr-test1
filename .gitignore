@@ -5,3 +5,6 @@ target/
 .project
 .settings/
 .DS_Store
+
+# Local PRD / docs (keep on disk, do not track)
+doc/
