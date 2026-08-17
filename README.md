@@ -43,4 +43,5 @@ curl -s http://localhost:8080/api/products/1
 
 ## PRD
 
-见 [`doc/PRD-aicrtest-商品查询与新增二次改造.docx`](doc/PRD-aicrtest-商品查询与新增二次改造.docx)（两大改动：查询 API、新增二次改造）。
+本地 PRD（Word/Markdown）放在 `doc/`，该目录已加入 `.gitignore`，不随仓库提交。
+开 PR 演示时请手动把 `doc/PRD-aicrtest-商品查询与新增二次改造.docx` 挂到 PR Description 附件。
